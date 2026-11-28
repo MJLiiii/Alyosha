@@ -15,6 +15,8 @@ V1 is done when these eight tasks work end to end, in the NixOS container, with 
 7. From QQ, a question gets an answer, and "remind me in ten minutes to stretch" delivers the reminder in QQ, or holds it until the next message if QQ refuses to send first.
 8. After `systemctl restart alyosha-telegram`, "what did I ask you before?" is answered from the earlier conversation.
 
+Alyosha 1.0.0, released on 2026-11-28, is this v1.
+
 ## Where to start implementing
 
 Build in this order. Each step builds only on finished ones and ends with a check.

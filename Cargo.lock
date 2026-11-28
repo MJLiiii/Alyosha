@@ -39,7 +39,7 @@ checksum = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
 
 [[package]]
 name = "alyosha"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "alyosha-config",
  "base64 0.22.1",
@@ -66,7 +66,7 @@ dependencies = [
 
 [[package]]
 name = "alyosha-bridge"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "alyosha-config",
  "alyosha-schedule",
@@ -82,7 +82,7 @@ dependencies = [
 
 [[package]]
 name = "alyosha-config"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "chrono",
  "chrono-tz",
@@ -97,7 +97,7 @@ dependencies = [
 
 [[package]]
 name = "alyosha-qq"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "alyosha-bridge",
  "alyosha-config",
@@ -116,7 +116,7 @@ dependencies = [
 
 [[package]]
 name = "alyosha-schedule"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "alyosha-config",
  "chrono",
@@ -133,7 +133,7 @@ dependencies = [
 
 [[package]]
 name = "alyosha-telegram"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "alyosha-bridge",
  "alyosha-config",

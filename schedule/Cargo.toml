@@ -1,6 +1,6 @@
 [package]
 name = "alyosha-schedule"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 description = "Scheduled tasks: the task file, due times, and the schedule MCP server"
 publish = false
